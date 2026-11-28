@@ -9,7 +9,7 @@ import com.klu.MS_Model.Ev_Station_02;
 import com.klu.MS_Service_02.Ev_Service_02;
 
 @RestController
-@RequestMapping("/stations2")
+@RequestMapping("/stations")
 
 public class Ev_Controller_02 {
 
